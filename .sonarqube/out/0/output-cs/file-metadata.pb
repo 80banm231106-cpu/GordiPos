@@ -1,0 +1,27 @@
+^
+SC:\Users\Ivan\GordiPos\obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.csutf-8A
+6C:\Users\Ivan\GordiPos\Properties\Settings.Designer.csutf-8B
+7C:\Users\Ivan\GordiPos\Properties\Resources.Designer.csutf-8:
+1C:\Users\Ivan\GordiPos\Properties\AssemblyInfo.csutf-8*
+!C:\Users\Ivan\GordiPos\Program.csutf-8(
+C:\Users\Ivan\GordiPos\login.csutf-83
+(C:\Users\Ivan\GordiPos\login.Designer.csutf-8-
+$C:\Users\Ivan\GordiPos\Inventario.csutf-88
+-C:\Users\Ivan\GordiPos\Inventario.Designer.csutf-83
+(C:\Users\Ivan\GordiPos\Form1.Designer.csutf-8(
+C:\Users\Ivan\GordiPos\Form1.csutf-8.
+%C:\Users\Ivan\GordiPos\DatosCocina.csutf-8-
+$C:\Users\Ivan\GordiPos\CajaLogica.csutf-87
+,C:\Users\Ivan\GordiPos\Creadores.Designer.csutf-8,
+#C:\Users\Ivan\GordiPos\Creadores.csutf-89
+.C:\Users\Ivan\GordiPos\CorteDeCaja.Designer.csutf-8.
+%C:\Users\Ivan\GordiPos\CorteDeCaja.csutf-8-
+$C:\Users\Ivan\GordiPos\ConexionBD.csutf-82
+'C:\Users\Ivan\GordiPos\Chef.Designer.csutf-8'
+C:\Users\Ivan\GordiPos\Chef.csutf-88
+-C:\Users\Ivan\GordiPos\Bienvenida.Designer.csutf-8-
+$C:\Users\Ivan\GordiPos\Bienvenida.csutf-8=
+2C:\Users\Ivan\GordiPos\AñadirProducto.Designer.csutf-82
+)C:\Users\Ivan\GordiPos\AñadirProducto.csutf-8:
+/C:\Users\Ivan\GordiPos\AperturaCaja.Designer.csutf-8/
+&C:\Users\Ivan\GordiPos\AperturaCaja.csutf-8

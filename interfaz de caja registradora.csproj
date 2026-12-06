@@ -228,6 +228,7 @@
     <Compile Include="Creadores.Designer.cs">
       <DependentUpon>Creadores.cs</DependentUpon>
     </Compile>
+    <Compile Include="CajaLogica.cs" />
     <Compile Include="DatosCocina.cs" />
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>

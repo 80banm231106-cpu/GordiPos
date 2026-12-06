@@ -1,0 +1,23 @@
+Summary
+  Generated on: 06/12/2026 - 03:47:03 p. m.
+  Parser: Cobertura
+  Assemblies: 1
+  Classes: 2
+  Files: 2
+  Line coverage: 100%
+  Covered lines: 46
+  Uncovered lines: 0
+  Coverable lines: 46
+  Total lines: 101
+  Branch coverage: 95.4% (21 of 22)
+  Covered branches: 21
+  Total branches: 22
+  Method coverage: 100% (11 of 11)
+  Full method coverage: 100% (11 of 11)
+  Covered methods: 11
+  Fully covered methods: 11
+  Total methods: 11
+
+GordiPos.Tests                                100%
+  DatosCocina                                 100%
+  interfaz_de_caja_registradora.CajaLogica    100%

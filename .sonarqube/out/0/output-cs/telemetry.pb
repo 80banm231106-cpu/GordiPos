@@ -1,0 +1,1 @@
+IR;C:\Users\Ivan\GordiPos\interfaz de caja registradora.csprojò	CSharp7_3

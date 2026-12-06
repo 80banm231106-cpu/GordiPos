@@ -218,30 +218,24 @@ namespace interfaz_de_caja_registradora
         private void button1_Click(object sender, EventArgs e)
         {
             double pagoIngresado;
-            if (!double.TryParse(txtPago.Text.Trim(), out pagoIngresado))
+            if (!double.TryParse(txtPago.Text.Trim(), out pagoIngresado) || pagoIngresado < 0)
             {
                 MessageBox.Show("Ingresa una cantidad válida.");
                 return;
             }
 
-            double tipoDeCambio = 20.00;
-            double pagoEnPesos = pagoIngresado;
-
-            // Antes de cobrar, convertimos si son dólares
-            if (rbDolares.Checked == true)
-            {
-                pagoEnPesos = pagoIngresado * tipoDeCambio;
-            }
+            // Antes de cobrar, convertimos si son dólares (lógica en CajaLogica, probada con pruebas unitarias)
+            double pagoEnPesos = (double)CajaLogica.ConvertirAPesos((decimal)pagoIngresado, rbDolares.Checked);
 
             // Verificamos si alcanza (usando los pesos)
-            if (pagoEnPesos < total)
+            if (!CajaLogica.PagoSuficiente((decimal)pagoEnPesos, (decimal)total))
             {
                 MessageBox.Show("Pago insuficiente.");
                 return;
             }
 
             // Calculamos el cambio final
-            double cambio = pagoEnPesos - total;
+            double cambio = (double)CajaLogica.CalcularCambio((decimal)pagoEnPesos, (decimal)total);
             lblCambio.Text = "Cambio: $" + cambio.ToString("0.00");
             lblCambio.Refresh();
 

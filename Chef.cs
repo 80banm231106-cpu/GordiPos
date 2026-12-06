@@ -15,6 +15,9 @@ namespace interfaz_de_caja_registradora
         public Chef()
         {
             InitializeComponent();
+            this.WindowState = FormWindowState.Maximized;
+            this.AutoScroll = true;
+            this.AutoScrollMinSize = new System.Drawing.Size(1753, 970);
         }
 
         private void timer1_Tick(object sender, EventArgs e)
